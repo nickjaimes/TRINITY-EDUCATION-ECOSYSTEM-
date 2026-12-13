@@ -740,3 +740,9 @@ TRINITY EDUCATIONAL ECOSYSTEM - Where learning journeys are personalized, progre
 </div>---
 
 Powered by DeepSeek AI Research • Enhanced by TRINITY AI • Monitored by EAGLE EYE • Balanced by 5 ELEMENTS • Validated by Learning Science
+
+## Index
+
+The contents of this repository, in reading order:
+
+This repository contains no documents beyond this README.
